@@ -7,6 +7,7 @@
 * [Manifesto](general/manifesto.md)
 * [Overview](general/overview.md)
 * [Indicative APR](general/indicative_apr.md)
+* [Fact Sheet](general/fact_sheet.md)
 
 ## Protocol
 
