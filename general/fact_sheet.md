@@ -44,7 +44,8 @@ One formula per row.
 | 9   | HODL PnL           | `hodl_pnl = capital_out − capital_in`                                                                          | Buy-and-hold PnL on the same capital                               |
 | 10  | HODL PnL%          | `hodl_pnl% = hodl_pnl / capital_in`                                                                            | Buy-and-hold return on the same capital                            |
 | 11  | HODL drawdown      | `hodl_dd = min(spot / spot.cummax − 1)`                                                                        | Path max drawdown of spot (HODL equity)                            |
-| 12  | Excess             | `excess = total_pnl − hodl_pnl`                                                                                | Edge of GrindURUS total PnL vs HODL PnL                            |
+| 12  | Excess             | `excess = total_pnl − hodl_pnl`                                                                                | Absolute edge of GrindURUS total PnL vs HODL PnL (quote)           |
+| 13  | Excess%            | `excess% = (total_pnl − hodl_pnl) / capital_in`                                                                | Relative edge vs HODL on invested `capital_in`                     |
 
 ---
 
@@ -61,10 +62,11 @@ The published face of a fact sheet is a **side-by-side of GrindURUS vs HODL** on
 | Total PnL | `total_pnl` | `hodl_pnl` |
 | Total PnL% | `total_pnl%` | `hodl_pnl%` |
 | Excess | `excess` | — |
+| Excess% | `excess%` | — |
 | Drawdown | `max_dd` | `hodl_dd` |
 | Risk profile | low / medium / high | low / medium / high |
 
-Same window, same capital: capital path, PnL by asset, `total_pnl` **vs** `hodl_pnl`, drawdown, risk profile.
+Same window, same capital: capital path, PnL by asset, `total_pnl` **vs** `hodl_pnl`, relative edge `excess%`, drawdown, risk profile.
 
 ---
 
